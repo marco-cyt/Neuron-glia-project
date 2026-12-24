@@ -1,1 +1,1 @@
-Network motifs used as counterexamples in the manuscript titled: Mathematical representation of the structure of neuron-glia networks
+Network motifs used as counterexamples in the manuscript titled: Mathematical representation of the structure of neuron-glia networks. This jupyter notebook contains both the plots for the motifs and the verification of matrix operations. 
